@@ -1,0 +1,7 @@
+* Look at distributions of every column and manipulate accordingly (look at potential groupings)
+* Look for outliers (plot target column)
+* Think of ways to deal with heavily biased data - target column is 99% 0 and 1% data
+* Develop shiny app / Power BI
+* Conduct data exploration with shiny / Power BI
+* Read kernels for ideas
+* Identify suitable ML models
