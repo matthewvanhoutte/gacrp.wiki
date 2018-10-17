@@ -1,4 +1,4 @@
-* Look at distributions of every column and manipulate accordingly (look at potential groupings)
+* Look at distributions of every column and manipulate accordingly (look at potential groupings). The column types need to be adjusted to cope with this. For example character columns need to be adjusted.
 * Look for outliers (plot target column)
 * Think of ways to deal with heavily biased data - target column is 99% 0 and 1% data
 * Develop shiny app / Power BI
