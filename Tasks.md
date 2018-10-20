@@ -7,3 +7,4 @@
 * Read kernels for ideas
 * Identify suitable ML models
 * Group times - if visitor and shiz is the same
+* **Aggregate After**
