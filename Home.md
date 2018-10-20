@@ -6,3 +6,11 @@ This area captures interesting findings within the dataset be they processed or 
 
 ### Columns
 * The test set does not contain <b>TransactionRevenue</b> or <b>pageviews</b> - MV: I get **campaignCode**??
+* Columns that are not available in the demo set include
+''' * browserVersion
+''' * browserSize
+''' * operatingSystemVersion
+''' * mobileDeviceBranding
+''' * mobileDeviceModel
+''' * mobileInputSelector
+''' * mobileDeviceInfo 
