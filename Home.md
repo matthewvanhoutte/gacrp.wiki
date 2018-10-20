@@ -13,4 +13,13 @@ This area captures interesting findings within the dataset be they processed or 
   * mobileDeviceBranding
   * mobileDeviceModel
   * mobileInputSelector
-  * mobileDeviceInfo 
+  * mobileDeviceInfo
+  * mobileDeviceMarketName
+  * flashVersion
+  * language
+  * screenColors
+  * screenResolution
+  * latitude
+  * longitude
+  * networkLocation
+  * adwordsClickInfor.criteriaParameters
