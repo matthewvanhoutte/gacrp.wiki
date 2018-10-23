@@ -9,7 +9,7 @@
 9. Look for outliers (plot target column)
 10. Decide on best features and datapoints.
 11. Identify and run suitable ML models
-12 Aggregate scores for each person
+12. Aggregate scores for each person
 
 ## Completed:
 1. Look at distributions of every column and manipulate accordingly (look at potential groupings). The column types need to be adjusted to cope with this. For example character columns need to be adjusted.
