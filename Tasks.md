@@ -5,6 +5,7 @@
 6. Read kernels for ideas
 7. Think of ways to deal with heavily biased data - target column is 99% 0 and 1% data
 8. Develop Tableau dashboard
+9. test
 9. Look for outliers (plot target column)
 10. Decide on best features and datapoints.
 11. Identify and run suitable ML models
