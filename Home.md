@@ -5,7 +5,7 @@ This area captures interesting findings within the dataset be they processed or 
 * sessionId contains the visitStartTime
 
 ### Columns
-* The test set does not contain <b>TransactionRevenue</b> or <b>pageviews</b> - MV: I get **campaignCode**??
+* The test set does not contain <b>TransactionRevenue</b> or <b>campaignCode</b>
 * Columns to use:
   * channelGrouping
   * 
