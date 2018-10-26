@@ -1,6 +1,8 @@
 ## To Do:
 3. Concatenate based on sessionId
    1. Need to decide what we want to do with column values (add, max, min?) - May be best to do this after processing column data types first.
+   2. Need to decide how to deal with location. What granularity to go to. Just do it at subcontinent?
+
 4. Process columns into correct data types and group them where necessary
 5. Stick through ML model to get a base
 6. Read kernels for ideas
