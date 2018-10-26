@@ -7,7 +7,8 @@
 7. Think of ways to deal with heavily biased data - target column is 99% 0 and 1% data
 8. Develop Tableau dashboard
 9. Look for outliers (plot target column)
-10. Decide on best features and datapoints.
+10. Decide on best features and datapoints. For factor variables with high cardinality (lots of categories), there is a method to replace this with a count of how many times each values. A popularity column. This will reduce the amount of data.
+
 11. Identify and run suitable ML models
 12. Aggregate scores for each person
 
