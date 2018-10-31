@@ -4,6 +4,7 @@
    2. Need to decide how to deal with location. What granularity to go to. Just do it at subcontinent?
 
 4. Process columns into correct data types and group them where necessary
+   * Still need to do time columns
 5. Stick through ML model to get a base
 6. Read kernels for ideas
 7. Think of ways to deal with heavily biased data - target column is 99% 0 and 1% data
