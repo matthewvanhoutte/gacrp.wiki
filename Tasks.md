@@ -16,4 +16,4 @@
 1. Look at distributions of every column and manipulate accordingly (look at potential groupings). The column types need to be adjusted to cope with this. For example character columns need to be adjusted.
 2. Create a table of the number of unique values in each column
 4. Process columns into correct data types and group them where necessary
-  * Try
+   * Try
