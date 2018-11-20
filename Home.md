@@ -1,7 +1,13 @@
 ## Data Findings:
 This area captures interesting findings within the dataset be they processed or unprocessed finsdings. The findings can range from graphs to simple data formatting and how the data is structured.
 
+Some interesting findings from histograms:
+
 ![](https://8jpzjw.db.files.1drv.com/y4m5QJ5CDesQqNirXpYIZT7VZANxg-OeWAxG9LGRGga34Si25G6fBfNxuMkNeDK6isC0jL8Ni5l2erCwu20jZPelaUOGRcagQLLRSwa1QFV1I9awMf0vcbPXobtj29PveoH8p7v30a-fDhBczQLKjPryxLaGRIWZbgqdtmJtUuki8Lzr9nllWNonp9b2k3F7eGuWCOYGX6sDB1f5WmytkPI6A?width=595&height=411&cropmode=none)
+
+![](https://ixsypg.db.files.1drv.com/y4ma9ckCus9k8gycZMkD1jlgsJ291TDvv3DtEr-_ybR0TAOJmokfbIhe8VQmp-CznxlHRMjhBeuj7Qg_B0tOlPVei7f5pipZ2JkjwXhvjZqrd8ehqEaZwPcsVjbwTPNKLLJX4d5lAuX3Ly9tAedzF-XPEvtjX4es4azc4Ukb1k4Bsv6hNqBIidZzdn6YYk7ENJ_vhYXcWz3J8gP2wqSMatcjQ?width=616&height=408&cropmode=none)
+
+![](https://8j8ysw.db.files.1drv.com/y4mq_jLAnAnACGfICEAZjj8gUfCpyB7EuhI0-JmpveaZ5r6nsBLJDUOIZZFtecOUvnWnvb68slKzzNQQsLJv7qlA4xhFmquzPypHzo7Znlu2IzN97OkFr5H6aUc4h-597e7QhrIG87HNTIHrr5rahC6WIxQs7mvxBvXoHf0fSIDGeGSFMd5zXB7i1Ql0zjy6adNWSCCO0Qe6mwZ3xp0cQ7dQg?width=625&height=404&cropmode=none)
 
 ### Data Format:
 * sessionId contains the visitStartTime
