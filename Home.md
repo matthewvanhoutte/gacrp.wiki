@@ -1,6 +1,8 @@
 ## Data Findings:
 This area captures interesting findings within the dataset be they processed or unprocessed finsdings. The findings can range from graphs to simple data formatting and how the data is structured.
 
+![](https://1drv.ms/u/s!ApQ6XwLJJ6_kgRZ9hlxCKnSiTJhO)
+
 ### Data Format:
 * sessionId contains the visitStartTime
 
